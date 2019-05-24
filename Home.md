@@ -6,7 +6,7 @@ Dynamic Analysis Tool for Reverse Engineering Visual Contracts from Java Applica
 # Overview
 Visual contracts model the operations of classes, components or services by pre- and post-conditions formalised as graph transformation rules. They provide a precise but intuitive notation to test, document and analyse software systems. 
 
-We developed the Visual Contract Extractor (VCE), a dynamic analysis tool which supports the reverse engineering of visual operation contracts from Java programs, for more details, click here to take a look at our Prezi presentation. 
+We developed the Visual Contract Extractor (VCE), a dynamic analysis tool which supports the reverse engineering of visual operation contracts from Java programs, for more details, [click here to take a look at our Prezi presentation](http://prezi.com/eqwd9wyesdzy/?utm_campaign=share&utm_medium=copy&rc=ex0share). 
 
 **VCE** has three main components:
 > * Extraction of contract instances
