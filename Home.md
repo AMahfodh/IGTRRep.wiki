@@ -8,10 +8,10 @@ Visual contracts model the operations of classes, components or services by pre-
 
 We developed the Visual Contract Extractor (VCE), a dynamic analysis tool which supports the reverse engineering of visual operation contracts from Java programs, for more details, click here to take a look at our Prezi presentation. 
 
-The tool has three main components:
-* Extraction of contract instances
-* Inference of rule features 
-* Exporting generalised rules to Henshin tool
+> The tool has three main components:
+> * Extraction of contract instances
+> * Inference of rule features 
+> * Exporting generalised rules to Henshin tool
 
 
 
